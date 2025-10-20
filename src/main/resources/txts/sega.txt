@@ -1,0 +1,16 @@
+INSERT INTO Sega (id, curiosidade) VALUES
+(1,'O nome SEGA é uma abreviação de Service Games, uma empresa originalmente americana.'),
+(2,'A SEGA começou em 1940 no Havaí, fornecendo máquinas de diversão (caça-níqueis) para bases militares dos EUA.'),
+(3,'O console Master System fez muito mais sucesso no Brasil e Europa do que no Japão e EUA.'),
+(4,'O console Mega Drive foi chamado de Sega Genesis nos EUA porque o nome Mega Drive já estava registrado lá.'),
+(5,'O jogo Sonic the Hedgehog 2 (1992) foi o primeiro jogo com lançamento mundial simultâneo (a "Sonic 2s Day").'),
+(6,'O primeiro mascote da SEGA antes de Sonic era o herói de cabelo azul Alex Kidd.'),
+(7,'O personagem Sonic apareceu pela primeira vez como um chaveiro no arcade de corrida Rad Mobile (1991).'),
+(8,'O Game Gear era tecnicamente superior ao Game Boy, mas era famoso por "devorar" seis pilhas AA rapidamente.'),
+(9,'O Sega Saturn foi lançado de surpresa nos EUA quatro meses antes do previsto, irritando varejistas e desenvolvedores.'),
+(10,'O personagem japonês de marketing do Saturn, Segata Sanshiro, era um mestre de artes marciais que punia quem não jogava Saturn.'),
+(11,'O Dreamcast foi o primeiro console a vir com um modem embutido para acesso à internet e jogos online (1998).'),
+(12,'O Dreamcast tinha um redemoinho no logo que tinha cores diferentes dependendo da região (laranja no Japão, azul na Europa).'),
+(13,'O ex-presidente da SEGA, Isao Okawa, doou $695 milhões de sua fortuna à empresa antes de morrer, após o fracasso do Dreamcast.'),
+(14,'A SEGA quase se uniu à Microsoft para fazer seu console seguinte, logo após o Dreamcast.'),
+(15,'Após sair do mercado de consoles, a SEGA se tornou uma desenvolvedora de software para todas as rivais (Nintendo, Sony, Microsoft);');

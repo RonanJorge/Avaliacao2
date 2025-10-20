@@ -1,0 +1,16 @@
+INSERT INTO Microsoft (id, curiosidade) VALUES
+(1,'O nome Xbox é uma abreviação do nome original do projeto: DirectX Box.'),
+(2,'O primeiro Xbox foi lançado em 2001 e marcou a primeira entrada da Microsoft no mercado de consoles.'),
+(3,'O Xbox original foi o primeiro console a incluir um disco rígido (HD) interno de fábrica.'),
+(4,'O protótipo inicial do primeiro Xbox tinha um design exagerado em forma de X de cor prateada.'),
+(5,'O Xbox 360 não se chamou Xbox 2 porque a Microsoft temia que parecesse inferior ao PlayStation 3.'),
+(6,'O Xbox 360 sofreu com o famoso problema do "Anel Vermelho da Morte" (Red Ring of Death), que exigiu bilhões de dólares em reparos.'),
+(7,'A Microsoft lançou o Xbox Live em 2002, estabelecendo a primeira grande plataforma online paga e estável em consoles.'),
+(8,'O jogo de lançamento Halo: Combat Evolved foi originalmente planejado para ser um jogo exclusivo para Mac.'),
+(9,'O console Dreamcast da SEGA já utilizava uma versão customizada do sistema operacional da Microsoft, o Windows CE.'),
+(10,'O primeiro controle do Xbox ("The Duke") era notoriamente muito grande e pesado, sendo reprojetado para o Japão.'),
+(11,'O Kinect para Xbox 360 foi o dispositivo de consumo mais vendido que usa câmera de sensor de movimento na história.'),
+(12,'O console Xbox One foi lançado inicialmente com uma exigência polêmica de estar sempre online e restrições a jogos usados.'),
+(13,'O controle atual do Xbox Series S/X ainda usa pilhas AA, uma decisão que divide a comunidade gamer.'),
+(14,'O console Xbox One S foi o primeiro a oferecer suporte a jogos em resolução 4K e filmes em Blu-ray 4K.'),
+(15,'Quatro engenheiros da Microsoft tiveram que convencer Bill Gates a aprovar o projeto Xbox em uma tensa reunião;');

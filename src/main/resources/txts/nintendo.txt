@@ -1,0 +1,16 @@
+INSERT INTO Nintendo (id, curiosidade) VALUES
+(1,'A Nintendo foi fundada em 1889 e começou fabricando cartas de baralho japonesas (Hanafuda).'),
+(2,'O nome "Nintendo" é geralmente traduzido como "Deixe o destino nas mãos do céu".'),
+(3,'Antes de videogames, a empresa tentou investir em motéis, táxis, aspiradores de pó e até arroz instantâneo.'),
+(4,'O personagem Mario foi originalmente chamado de Jumpman em seu jogo de estreia, Donkey Kong (1981).'),
+(5,'O nome de Mario é uma homenagem a Mario Segale, o proprietário do depósito onde a Nintendo of America estava instalada.'),
+(6,'O Nintendo Entertainment System (NES) foi lançado para revitalizar o mercado de videogames após o "crash" de 1983.'),
+(7,'O Direcional Digital (D-Pad), presente nos controles desde o NES, foi criado por Gunpei Yokoi, o inventor do Game Boy.'),
+(8,'O Game Boy (1989) foi projetado para ser portátil e acessível, e não o mais tecnologicamente avançado.'),
+(9,'O Super Nintendo (SNES) foi o console que a Nintendo originalmente prometeu à Sony para adicionar o periférico de CD-ROM.'),
+(10,'O Nintendo 64 foi o último grande console de mesa a usar cartuchos (CDs eram mais caros para a pirataria na época).'),
+(11,'O console de 64 bits tinha o codinome de desenvolvimento de "Project Reality" (Projeto Realidade).'),
+(12,'A Nintendo foi a sócia majoritária do time americano de beisebol Seattle Mariners por muitos anos.'),
+(13,'O criador de Mario e Zelda, Shigeru Miyamoto, originalmente queria ser um ilustrador de mangás.'),
+(14,'O Wii se tornou o primeiro console da Nintendo a atingir a marca de 100 milhões de unidades vendidas.'),
+(15,'O GameCube teve problemas com a máfia japonesa (Yakuza), que tentava roubar caminhões carregados de consoles para revenda ilegal;');

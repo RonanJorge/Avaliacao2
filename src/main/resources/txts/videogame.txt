@@ -1,0 +1,1 @@
+INSERT INTO videogame VALUES (1, 'Microsoft'), (2, 'Nintendo'), (3, 'Sega'), (4, 'Sony')

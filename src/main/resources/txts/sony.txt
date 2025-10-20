@@ -1,0 +1,16 @@
+INSERT INTO Sony (id, curiosidade) VALUES
+(1,'O PlayStation foi originalmente concebido como um periférico de CD-ROM para o Super Nintendo.'),
+(2,'A Sony decidiu criar o console sozinha após a Nintendo romper publicamente a parceria.'),
+(3,'O PlayStation 1 quase foi lançado em uma parceria com a SEGA.'),
+(4,'O console foi pioneiro ao focar totalmente em gráficos 3D desde o início.'),
+(5,'O PlayStation 2 (PS2) é o console de videogame mais vendido da história, com mais de 155 milhões de unidades.'),
+(6,'O PS2 popularizou o formato DVD, sendo muitas vezes o leitor de DVD mais barato do mercado na época.'),
+(7,'A tela de inicialização do PS2 exibia torres que representavam os jogos salvos no Memory Card.'),
+(8,'O controle original do PS1 não possuía alavancas analógicas (o Dual Analog e o DualShock vieram depois).'),
+(9,'O PS3 foi o primeiro console a incluir de fábrica um leitor de Blu-ray, tecnologia desenvolvida pela Sony.'),
+(10,'O primeiro nome da marca era grafado com um espaço: "Play Station".'),
+(11,'O primeiro modelo a usar o nome DualShock foi o PS1, adicionando vibração ao controle.'),
+(12,'O design vertical do PS2 foi inspirado em um protótipo de computador chamado Falcon 030 Microbox da Atari.'),
+(13,'O sistema operacional do PS4 e PS5 é baseado em uma versão modificada do FreeBSD (sistema Unix).'),
+(14,'Na E3, o preço baixo do PS1 foi revelado em duas palavras: "$299", que surpreendeu a concorrência.'),
+(15,'O logo do PlayStation 2 pode ser girado manualmente para ficar alinhado na vertical ou horizontal;');
